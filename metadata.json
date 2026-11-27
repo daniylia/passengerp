@@ -1,0 +1,10 @@
+{
+  "name": "PAT - ",
+  "description": "Locate official Singapore Police Force speed enforcement cameras along your driving route from your current location to your destination.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
