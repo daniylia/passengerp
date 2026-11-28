@@ -308,16 +308,21 @@ function SpeedWatchWorkspace({
 
       {/* Three-Zone Single-Row Top Header */}
       <header className="flex items-center justify-between gap-8 border-b border-slate-800 bg-slate-900 px-5 py-3 shrink-0">
-        {/* Zone 1: Single text element wordmark */}
+        {/* Zone 1: Brand logo */}
         <a
           href="#top"
           onClick={(e) => {
             e.preventDefault();
             setSidebarView('route');
           }}
-          className="font-['BBH_Bogle',sans-serif] text-[23px] font-normal text-[#fe9101] tracking-tight whitespace-nowrap shrink-0"
+          aria-label="Passenger Princess"
+          className="inline-flex items-center shrink-0"
         >
-          Passenger Princess
+          <img
+            src={`${import.meta.env.BASE_URL}assets/aistudio/Passenger_Princess_Crown_Logo_cbd93d00.png`}
+            alt="Passenger Princess"
+            className="h-11 w-auto object-contain select-none"
+          />
         </a>
 
         {/* Zone 2: Clean single-line navigation links */}
