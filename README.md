@@ -45,9 +45,11 @@ Singapore Police Force (SPF) Camera Dataset — Static dataset of 100 official S
 TESTING
 
 
-Ran through multiple scenarios and routes to see if they were able to detect and indicate the speed cameras within that route. 
+Ran through multiple scenarios and routes to see if they were able to detect and indicate the speed cameras within that route. For any bugs found, you can drop off an email to the developer: dnnyiyl@gmail.com
 
 
-DEPLOYMENT
 
 CREDITS
+
+
+Google AI Studio, Github/Copilot
